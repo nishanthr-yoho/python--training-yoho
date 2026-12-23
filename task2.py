@@ -79,4 +79,4 @@ while i < len(sales):
     print("Added", x, "total", total)
 
     if total > 30000:
-        break
+        break 

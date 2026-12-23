@@ -38,3 +38,4 @@ result = combined.groupby('customer_id').agg(
 print("\nMonthly Combined Aggregation:")
 print(result)
 
+ 
